@@ -4,6 +4,7 @@ This page tracks prior work relevant to AI-assisted vulnerability triage for ind
 
 ## ANDVI: Automated Network Device and Vulnerability Identification in SCADA/ICS by Passive Monitoring
 **Citation:** Al Ghazo, A. T., & Kumar, R. (2024). *IEEE Transactions on Systems, Man, and Cybernetics: Systems*, 54(4), 2539–2550.
+https://doi.org/10.1109/TSMC.2023.3345254
 
 **What it is:** A passive network-monitoring approach that identifies ICS devices (PLCs, HMIs, SCADA stations) and automatically links them to known vulnerabilities.
 
