@@ -6,8 +6,6 @@
 - Defined project scope: clarified what falls under my data science role (modeling and dataset analysis) versus what's out of scope entirely
 - Set up the wiki structure to document the project as it develops (Home, Literature Review, Project Scope, Background, Data Sources, Progress Log).
 
-# Progress Log
-
 ## Week of [September 21st-27th]
 **Focus:** Scoping the project and literature review, no coding yet, this week to define scope before starting the technical work next week.
 
