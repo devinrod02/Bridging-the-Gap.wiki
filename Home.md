@@ -6,8 +6,8 @@ This project builds a data-driven system to help prioritize cybersecurity vulner
 ## Project Pages
 - [Literature Review](Literature-Review):  summaries of prior work and where the gaps are
 - [Project Scope](Project-Scope):  what's in scope this semester, what isn't
-- [Data Sources](Data-Sources): datasets used and their format
 - [Methodology](Methodology): the step-by-step approach
+- [Data Sources](Data-Sources): datasets used and their format
 - [Progress Log](Progress-Log): weekly notes and updates
 
 ## Status
