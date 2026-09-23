@@ -16,4 +16,4 @@ Currently in the scoping and literature review phase. Coding begins next.
 ## Team
 - Devin Rodriguez — Data Science lead (modeling and dataset analysis)
 - Stacy — mentor
-- Dr. Chen - SI
+- Dr. Chen - Research director
