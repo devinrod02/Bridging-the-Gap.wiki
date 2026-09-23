@@ -3,6 +3,17 @@
 ## Goal
 Build a system that identifies which published cybersecurity vulnerabilities are actually relevant to a specific environment, based on real testbed network traffic, then validates selected vulnerabilities on the testbed and links each one to its real operational impact. That impact consists of helping smaller organizations, like a rural water utility, that can't afford a full analytics / security team.
 
+## Terminology
+A few terms that come up a lot in this project, explained simply:
+
+- **ICS (Industrial Control System)** : the computer systems that run physical infrastructure, like water treatment plants, power grids, or food/agriculture facilities.
+- **SCADA** : a type of ICS setup used to monitor and control equipment across a large area.
+- **PLC** : a small industrial computer that directly controls physical equipment (like a pump or valve).
+- **CIP / Modbus** : two different "languages" industrial devices use to talk to each other over a network.
+- **Testbed** : a small, safe, lab-built version of a real industrial system, used for research without risking actual infrastructure.
+- **CISA advisory** : a public warning published by the federal Cybersecurity and Infrastructure Security Agency about a known security vulnerability.
+- **Vulnerability triage** : the process of deciding which security threats to deal with first, since you usually can't fix everything at once.
+
 ## In Scope (This Semester)
 - Using existing ICS testbed data to identify devices, protocols, and communication patterns present in the industry control system environment.
 - Comparing that environment against CISA's published ICS vulnerability advisories to determine which are relevant.
