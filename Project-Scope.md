@@ -1,7 +1,7 @@
 # Project Scope
 
 ## Goal
-Build a system that identifies which published cybersecurity vulnerabilities are actually relevant to a specific environment, based on real testbed network traffic, then validates selected vulnerabilities on the testbed and links each one to its real operational impact.
+Build a system that identifies which published cybersecurity vulnerabilities are actually relevant to a specific environment, based on real testbed network traffic, then validates selected vulnerabilities on the testbed and links each one to its real operational impact. That impact consists of helping smaller organizations, like a rural water utility, that can't afford a full analytics / security team.
 
 ## In Scope (This Semester)
 - Using existing ICS testbed data to identify devices, protocols, and communication patterns present in the industry control system environment.
