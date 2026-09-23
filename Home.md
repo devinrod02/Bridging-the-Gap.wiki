@@ -14,6 +14,6 @@ This project builds a data-driven system to help prioritize cybersecurity vulner
 Currently in the scoping and literature review phase. Coding begins next.
 
 ## Team
-- Devin Rodriguez — Data Science lead (modeling and dataset analysis)
-- Stacy — Mentor
-- Dr. Chen - Research director
+- Devin Rodriguez: Data Science lead (modeling and dataset analysis)
+- Stacy: Mentor
+- Dr. Chen: Research director
