@@ -31,9 +31,12 @@
 - Summarized each file: duplicate rows, tag changes and controller status values.
 
 **Found:**
-- About 96% of rows are exact repeats.
-- Controller status is coded four different ways, so the files can't be combined yet.
-- Tag changes are rare in every file (0.28% to 0.83% of rows).
+- **Notebook:** `Research.ipynb` (uploaded to repository root / `notebooks/`)
+- **Action:** Audited and inventoried all 18 fuzzing telemetry CSV files (`fuzzing_data_01.csv` through `fuzzing_data_18.csv`).
+- **Key Findings:**
+  - **Volume & Duplication:** 18,588,041 total rows across all files; 17,922,610 are exact duplicates (96.4% duplication rate). Deduplication reduces the active working dataset to 665,431 unique rows.
+  - **Schema Divergence:** Files `05`, `07`, `08`, `09`, and `10` include `recursion_level` instead of `is_tag`.
+  - **PLC Status Coding:** Controller status is inconsistently encoded across files (strings `['Error', 'Triggered', 'Unknown']`, numeric `0`, and code `6031`).
 
 **Next week:**
 - Wait for answers from Stacy on what `label`, `recursion_level` and the status value 6031 mean.
