@@ -1,7 +1,7 @@
 # Data Sources
 
 ## The fuzzing dataset Stacy gave me
-Stacy shared about 4GB of data she collected through her own monitoring setup, tied to earlier work she did. It's already labeled and mostly cleaned, though she mentioned there might be some duplicate or unused files mixed in. I haven't gone through it yet, so I still need to figure out exactly what format it's in and what's actually inside it.
+Stacy shared about 4GB of data she collected through her own monitoring setup, tied to earlier work she did. In October 19th, I already labeled and mostly cleaned, and verified that there might be some duplicate or unused files mixed in.
 
 - **File Count:** 18 files (~3.7 GB total)
 - **Raw Row Count:** 18,588,041 rows
